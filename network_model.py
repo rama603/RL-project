@@ -61,7 +61,61 @@ class Network:
         for comp in self.computers.values():
             comp.reset()
 
-    opi = get_global_observation = property(lambda self: [
-        # Helper to gather all features (5 features * 5 computers = 25) + 1 time feature placeholder
-        # We will handle the full 26-vector formatting in the environment class next.
-    ])
+    
+    def apply_action(self, action_id):
+        """
+        Applies the 16 discrete defensive actions:
+        0: Monitor (Do nothing)
+        1-5: Block PC1-Server
+        6-10: Patch PC1-Server
+        11-15: Isolate PC1-Server
+        """
+        host_names = ["PC1", "PC2", "PC3", "PC4", "Server"]
+        
+        if action_id == 0:
+            return # Monitor / No-op
+        elif 1 <= action_id <= 5:
+            target = host_names[action_id - 1]
+            self.computers[target].blocked = True
+        elif 6 <= action_id <= 10:
+            target = host_names[action_id - 6]
+            self.computers[target].vulnerable = False
+        elif 11 <= action_id <= 15:
+            target = host_names[action_id - 11]
+            self.computers[target].isolated = True
+            self.computers[target].service_available = False
+
+    def simulate_attacks(self, ext_success_prob=0.3, lat_success_prob=0.2):
+        """
+        Simulates external compromises and lateral movement between connected machines.
+        """
+        # 1. External Attack (Targets exposed/vulnerable hosts via gateway)
+        for name, comp in self.computers.items():
+            if not comp.isolated and comp.vulnerable and not comp.blocked:
+                if np.random.rand() < ext_success_prob:
+                    comp.compromised = True
+                    comp.alert_level = min(1.0, comp.alert_level + 0.5)
+
+        # 2. Lateral Movement (From compromised hosts to connected neighbors)
+        compromised_hosts = [name for name, comp in self.computers.items() if comp.compromised]
+        
+        for host in compromised_hosts:
+            for neighbor_name in self.topology[host]:
+                neighbor = self.computers[neighbor_name]
+                # Can only spread if neighbor is reachable (not isolated, not blocked) and vulnerable
+                if not neighbor.isolated and not neighbor.blocked and neighbor.vulnerable:
+                    if np.random.rand() < lat_success_prob:
+                        neighbor.compromised = True
+                        neighbor.alert_level = min(1.0, neighbor.alert_level + 0.5)
+
+    def get_global_observation(self, time_step, max_steps=50):
+        """
+        Gathers all 26 numerical features (5 features * 5 computers + 1 time feature).
+        """
+        obs = []
+        for name in ["PC1", "PC2", "PC3", "PC4", "Server"]:
+            obs.extend(self.computers[name].get_observation_features())
+        
+        # Add normalized time feature
+        obs.append(float(time_step) / float(max_steps))
+        return np.array(obs, dtype=np.float32)
