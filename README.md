@@ -21,6 +21,8 @@ company network (PC1-PC4 + a critical Server) against an attacker whose strategy
 ## Setup
 
 ```bash
+!git clone <repo-url>
+%cd <repo-folder>
 pip install -r requirements.txt
 python -m unittest test_env -v        # all 19 tests must pass before you do anything else
 ```
