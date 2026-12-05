@@ -1,0 +1,6 @@
+# Exact versions used for the reported results (Google Colab, Python 3.13).
+gymnasium==1.4.0
+numpy==2.4.6
+pandas==2.2.3
+stable_baselines3==2.9.2
+torch==2.14.1

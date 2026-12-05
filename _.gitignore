@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+# large training artifacts (keep small final models and CSV results, they are tracked)
+*.tmp
+tensorboard_logs/
+logs/
