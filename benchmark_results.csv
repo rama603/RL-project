@@ -1,0 +1,36 @@
+level,policy,reward_mean,reward_std,damage_mean,cost_mean
+easy,Trained DQN,-88.88,257.8935160099998,6.9,9.94
+easy,Trained DQN | alerts zeroed,-110.6,330.1154343559234,9.04,10.1
+easy,Trained DQN | alerts random,-75.84,209.61348811562675,5.56,10.12
+easy,Reactive patch,-83.72,180.04266605446608,4.98,16.96
+easy,Patch all hosts,-550.4,411.2564163633195,53.04,10.0
+easy,Patch exposed only,-706.5,668.3343100574741,69.85,4.0
+easy,Random,-1309.44,387.4160636834771,40.93,93.71
+easy,No-Op,-1537.6,729.4451590078585,153.76,0.0
+medium,Trained DQN,-699.7,720.0859045975002,56.23,68.66
+medium,Trained DQN | alerts zeroed,-573.04,592.5183190416984,44.55,63.77
+medium,Trained DQN | alerts random,-670.52,629.3654340683161,52.54,72.5
+medium,Reactive patch,-365.58,400.38674253776185,19.33,86.14
+medium,Patch all hosts,-1865.5,516.1693036204304,184.55,10.0
+medium,Patch exposed only,-2072.1,538.9120429160959,206.41,4.0
+medium,Random,-1564.64,446.61839460550664,66.45,93.71
+medium,No-Op,-2093.1,515.2799142213871,209.31,0.0
+hard,Trained DQN,-1953.4,948.5157879550555,177.81,40.11
+hard,Trained DQN | alerts zeroed,-2032.96,851.9595520915298,189.35,51.47
+hard,Trained DQN | alerts random,-2075.18,918.0966003640357,188.48,35.41
+hard,Reactive patch,-625.4,700.6364820647009,45.2,86.7
+hard,Patch all hosts,-2397.6,376.91675473504756,237.76,10.0
+hard,Patch exposed only,-2530.5,478.22249006085025,252.25,4.0
+hard,Random,-1845.44,416.9277232326966,94.53,93.71
+hard,No-Op,-2749.6,344.4181179903287,274.96,0.0
+switching,DQN trained on easy,-53.46,141.33530486046294,3.43,9.58
+switching,DQN trained on easy | alerts zeroed,-54.9,146.4266027742227,3.51,9.9
+switching,DQN trained on easy | alerts random,-104.48,286.8594248059492,8.52,9.64
+switching,DQN trained on switching,-46.88,142.33040996217218,2.69,9.99
+switching,DQN trained on switching | alerts zeroed,-64.84,278.98002509140326,4.53,9.77
+switching,DQN trained on switching | alerts random,-78.32,234.85531205403893,5.83,10.01
+switching,Reactive patch,-98.2,193.4492181426433,6.44,16.9
+switching,Patch all hosts,-559.1,433.5898868746825,53.91,10.0
+switching,Patch exposed only,-809.5,708.0951560348369,80.15,4.0
+switching,Random,-1382.84,437.2045910097468,48.27,93.71
+switching,No-Op,-1710.4,822.3976167280642,171.04,0.0
