@@ -1,0 +1,9 @@
+policy,evaluation_level,episodes,mean_reward,std_reward,mean_security_damage,mean_unavailable_host_steps,mean_action_cost,mean_new_compromises,server_compromise_percent
+specialized,easy,100,-66.84,293.7729735697278,4.78,0.0,9.52,0.08,1.0
+specialized,medium,100,-667.68,650.028730988955,52.9,0.0,69.34,1.39,17.0
+specialized,hard,100,-1932.92,899.2416297563568,175.42,23.21,42.94,3.79,55.00000000000001
+specialized,switching,100,-109.42,330.34530999907327,8.66,0.0,11.41,0.22,3.0
+mixed,easy,100,-169.12,166.72879326934054,5.25,0.0,58.31,0.12,0.0
+mixed,medium,100,-688.62,424.4159095067293,50.22,0.0,93.21,1.88,2.0
+mixed,hard,100,-1108.1,538.7344223063697,92.15,0.0,93.3,2.76,6.0
+mixed,switching,100,-194.72,242.60047715359403,7.78,0.0,58.46,0.18,0.0

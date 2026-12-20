@@ -1,0 +1,10 @@
+level,gamma,seed,timesteps,completed_episodes,last_20_mean_training_reward,last_20_reward_std,model,monitor
+easy,0.9,42,100000,2000,-417.8,547.9280609715111,models/dqn_easy_gamma090_100000_seed42.zip,training_runs\dqn_easy_gamma090_100000_seed42\training.monitor.csv
+medium,0.9,42,100000,2000,-1175.1,905.2138918509812,models/dqn_medium_gamma090_100000_seed42.zip,training_runs\dqn_medium_gamma090_100000_seed42\training.monitor.csv
+hard,0.9,42,100000,2000,-1470.2,834.1440882725238,models/dqn_hard_gamma090_100000_seed42.zip,training_runs\dqn_hard_gamma090_100000_seed42\training.monitor.csv
+easy,0.95,42,100000,2000,-164.4,166.5816316404663,models/dqn_easy_gamma095_100000_seed42.zip,training_runs\dqn_easy_gamma095_100000_seed42\training.monitor.csv
+medium,0.95,42,100000,2000,-1033.5,654.4780744990622,models/dqn_medium_gamma095_100000_seed42.zip,training_runs\dqn_medium_gamma095_100000_seed42\training.monitor.csv
+hard,0.95,42,100000,2000,-1377.2,828.6380150584451,models/dqn_hard_gamma095_100000_seed42.zip,training_runs\dqn_hard_gamma095_100000_seed42\training.monitor.csv
+easy,0.99,42,100000,2000,-185.3,194.57674578427915,models/dqn_easy_gamma099_100000_seed42.zip,training_runs\dqn_easy_gamma099_100000_seed42\training.monitor.csv
+medium,0.99,42,100000,2000,-879.5,696.2329710664384,models/dqn_medium_gamma099_100000_seed42.zip,training_runs\dqn_medium_gamma099_100000_seed42\training.monitor.csv
+hard,0.99,42,100000,2000,-1110.7,399.41621148871764,models/dqn_hard_gamma099_100000_seed42.zip,training_runs\dqn_hard_gamma099_100000_seed42\training.monitor.csv

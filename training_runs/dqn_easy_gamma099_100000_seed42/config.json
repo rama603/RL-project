@@ -1,0 +1,15 @@
+{
+    "level": "easy",
+    "timesteps": 100000,
+    "seed": 42,
+    "learning_rate": 0.0005,
+    "gamma": 0.99,
+    "exploration_fraction": 0.3,
+    "exploration_initial_eps": 1.0,
+    "exploration_final_eps": 0.05,
+    "learning_starts": 5000,
+    "batch_size": 64,
+    "buffer_size": 100000,
+    "run_name": "gamma099",
+    "model_path": "models\\dqn_easy_gamma099_100000_seed42.zip"
+}
