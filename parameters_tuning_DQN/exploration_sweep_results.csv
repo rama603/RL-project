@@ -1,0 +1,5 @@
+level,learning_rate,gamma,exploration_fraction,seed,timesteps,episodes,last_20_mean_reward,last_20_std,last_100_mean_reward,last_100_std,model_path
+easy,0.0005,0.99,0.1,42,100000,2000,-316.3,365.8788187364773,-314.02,310.2568606815972,models\dqn_easy_explore10_100000_seed42.zip
+easy,0.0005,0.99,0.3,42,100000,2000,-185.3,194.57674578427915,-207.6,284.3634294349398,models\dqn_easy_gamma099_100000_seed42.zip
+easy,0.0005,0.99,0.5,42,100000,2000,-246.6,207.37415460948841,-204.98,211.07733085293646,models\dqn_easy_explore50_100000_seed42.zip
+medium,0.0001,0.99,0.1,42,100000,2000,-807.8,209.02143430758483,-876.54,414.03012982149016,models\dqn_medium_explore10_100000_seed42.zip
