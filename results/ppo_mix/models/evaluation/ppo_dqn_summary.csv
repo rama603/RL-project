@@ -1,0 +1,5 @@
+model,algorithm,episodes,mean_reward,std_reward,mean_security_damage,mean_unavailable_host_steps,mean_action_cost,mean_new_compromises,server_compromise_percent
+DQN_Mix_seed_42,DQN,50,-284.76,333.9954515149167,14.28,0.0,70.98,0.5,0.0
+PPO_seed_123,PPO,50,-316.28,370.57418437129286,16.66,0.0,74.84,0.64,6.0
+PPO_seed_42,PPO,50,-365.16,368.8138936689686,21.54,0.0,74.88,0.86,4.0
+PPO_seed_456,PPO,50,-309.36,387.8117447779981,16.58,0.0,71.78,0.52,2.0
