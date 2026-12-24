@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-12-24T17:23:02+00:00",
+  "episode_seeds": {
+    "first": 20000,
+    "last": 20499,
+    "count": 500
+  },
+  "conditions": {
+    "reward": "raw (unscaled)",
+    "actions": "greedy / deterministic=True",
+    "device": "cpu",
+    "attacker": "matched schedule (matched_attacker.py)",
+    "observation": "26 visible features only",
+    "max_episode_steps": 50
+  },
+  "requirements_md5": "82ccec653ab672707dd980168c479ed2",
+  "agents": [
+    {
+      "name": "DQN (mixed)",
+      "family": "DQN",
+      "train_seed": "42",
+      "file": "Final_Mixed_Models/dqn_mixed_final1m_1000000_seed42.zip",
+      "md5": "f280121ae9a6f2dc3ec828c24dff7ed4",
+      "num_timesteps": 1000000,
+      "algorithm": "DQN",
+      "rollout_size": 1,
+      "budget_status": "matched (exactly 1,000,000 steps)"
+    },
+    {
+      "name": "DQN (mixed)",
+      "family": "DQN",
+      "train_seed": "123",
+      "file": "Final_Mixed_Models/dqn_mixed_final1m_1000000_seed123.zip",
+      "md5": "add699115ba4efe69d153dc51d8eb0ec",
+      "num_timesteps": 1000000,
+      "algorithm": "DQN",
+      "rollout_size": 1,
+      "budget_status": "matched (exactly 1,000,000 steps)"
+    },
+    {
+      "name": "DQN (mixed)",
+      "family": "DQN",
+      "train_seed": "456",
+      "file": "Final_Mixed_Models/dqn_mixed_final1m_1000000_seed456.zip",
+      "md5": "612d8858216a0e733df9f4208ee539b5",
+      "num_timesteps": 1000000,
+      "algorithm": "DQN",
+      "rollout_size": 1,
+      "budget_status": "matched (exactly 1,000,000 steps)"
+    },
+    {
+      "name": "PPO (mixed)",
+      "family": "PPO",
+      "train_seed": "42",
+      "file": "results/ppo_mix/models/ppo_mix_seed_42.zip",
+      "md5": "28469f4b0eec826ca7cdc243e433fc25",
+      "num_timesteps": 1001472,
+      "algorithm": "PPO",
+      "rollout_size": 2048,
+      "budget_status": "matched (1,001,472 steps = 1,000,000 requested, rounded up to 489 complete rollouts of 2,048 steps; +0.15%)"
+    },
+    {
+      "name": "PPO (mixed)",
+      "family": "PPO",
+      "train_seed": "123",
+      "file": "results/ppo_mix/models/ppo_mix_seed_123.zip",
+      "md5": "63dc931e76af4dcbd1af1783d12cc009",
+      "num_timesteps": 1001472,
+      "algorithm": "PPO",
+      "rollout_size": 2048,
+      "budget_status": "matched (1,001,472 steps = 1,000,000 requested, rounded up to 489 complete rollouts of 2,048 steps; +0.15%)"
+    },
+    {
+      "name": "PPO (mixed)",
+      "family": "PPO",
+      "train_seed": "456",
+      "file": "results/ppo_mix/models/ppo_mix_seed_456.zip",
+      "md5": "26c5635d075b3cf0d1ca2820834579ed",
+      "num_timesteps": 1001472,
+      "algorithm": "PPO",
+      "rollout_size": 2048,
+      "budget_status": "matched (1,001,472 steps = 1,000,000 requested, rounded up to 489 complete rollouts of 2,048 steps; +0.15%)"
+    }
+  ],
+  "ppo_available": true,
+  "packages": {
+    "python": "3.13.17",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "gymnasium": "1.4.0",
+    "torch": "2.14.1+cpu",
+    "stable_baselines3": "2.9.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "git": {
+    "commit": "051564ecbbc9c678f83f268bd47f9b628de76c68",
+    "uncommitted_changes": true
+  },
+  "experiment": "behavior",
+  "source_episodes": "evaluation"
+}

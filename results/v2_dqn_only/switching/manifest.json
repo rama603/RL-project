@@ -1,0 +1,90 @@
+{
+  "created_utc": "2026-12-21T17:52:23+00:00",
+  "episode_seeds": {
+    "first": 20000,
+    "last": 20499,
+    "count": 500
+  },
+  "conditions": {
+    "reward": "raw (unscaled)",
+    "actions": "greedy / deterministic=True",
+    "device": "cpu",
+    "attacker": "matched schedule (matched_attacker.py)",
+    "observation": "26 visible features only"
+  },
+  "agents": [
+    {
+      "name": "Random",
+      "family": "baseline",
+      "train_seed": "-"
+    },
+    {
+      "name": "No-op",
+      "family": "baseline",
+      "train_seed": "-"
+    },
+    {
+      "name": "Patch-all",
+      "family": "baseline",
+      "train_seed": "-"
+    },
+    {
+      "name": "Patch-exposed",
+      "family": "baseline",
+      "train_seed": "-"
+    },
+    {
+      "name": "Reactive-patch",
+      "family": "baseline",
+      "train_seed": "-"
+    },
+    {
+      "name": "Alert-responder",
+      "family": "baseline",
+      "train_seed": "-"
+    },
+    {
+      "name": "DQN (mixed)",
+      "family": "DQN",
+      "train_seed": "42",
+      "file": "Final_Mixed_Models/dqn_mixed_final1m_1000000_seed42.zip",
+      "md5": "f280121ae9a6f2dc3ec828c24dff7ed4",
+      "num_timesteps": 1000000,
+      "algorithm": "DQN"
+    },
+    {
+      "name": "DQN (mixed)",
+      "family": "DQN",
+      "train_seed": "123",
+      "file": "Final_Mixed_Models/dqn_mixed_final1m_1000000_seed123.zip",
+      "md5": "add699115ba4efe69d153dc51d8eb0ec",
+      "num_timesteps": 1000000,
+      "algorithm": "DQN"
+    },
+    {
+      "name": "DQN (mixed)",
+      "family": "DQN",
+      "train_seed": "456",
+      "file": "Final_Mixed_Models/dqn_mixed_final1m_1000000_seed456.zip",
+      "md5": "612d8858216a0e733df9f4208ee539b5",
+      "num_timesteps": 1000000,
+      "algorithm": "DQN"
+    }
+  ],
+  "ppo_available": false,
+  "packages": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "gymnasium": "1.4.0",
+    "torch": "2.16.0+cpu",
+    "stable_baselines3": "2.9.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "git": {
+    "commit": "9873d8d6cb0ecb4bd7b3c218097d7e9d4522613c",
+    "uncommitted_changes": true
+  },
+  "experiment": "switching"
+}

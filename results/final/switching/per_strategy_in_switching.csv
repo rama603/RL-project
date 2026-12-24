@@ -1,0 +1,49 @@
+agent,family,train_seed,strategy,steps,reward_per_step
+Random,baseline,-,baseline,6045,-26.674607113316792
+Random,baseline,-,noisy,6380,-26.492789968652037
+Random,baseline,-,stealthy,6270,-26.124401913875598
+Random,baseline,-,server_hunter,6305,-26.368279143536874
+No-op,baseline,-,baseline,6045,-34.054590570719604
+No-op,baseline,-,noisy,6380,-33.93730407523511
+No-op,baseline,-,stealthy,6270,-31.261562998405104
+No-op,baseline,-,server_hunter,6305,-35.50991276764473
+Patch-all,baseline,-,baseline,6045,-10.524400330851943
+Patch-all,baseline,-,noisy,6380,-10.365203761755486
+Patch-all,baseline,-,stealthy,6270,-9.864433811802233
+Patch-all,baseline,-,server_hunter,6305,-11.002379064234734
+Patch-exposed,baseline,-,baseline,6045,-17.537799834574027
+Patch-exposed,baseline,-,noisy,6380,-16.803134796238243
+Patch-exposed,baseline,-,stealthy,6270,-16.116427432216906
+Patch-exposed,baseline,-,server_hunter,6305,-18.642347343378272
+Reactive-patch,baseline,-,baseline,6045,-1.4196856906534325
+Reactive-patch,baseline,-,noisy,6380,-1.515987460815047
+Reactive-patch,baseline,-,stealthy,6270,-1.5279106858054226
+Reactive-patch,baseline,-,server_hunter,6305,-1.7329103885804917
+Alert-responder,baseline,-,baseline,6045,-15.114640198511166
+Alert-responder,baseline,-,noisy,6380,-16.078996865203763
+Alert-responder,baseline,-,stealthy,6270,-13.837639553429026
+Alert-responder,baseline,-,server_hunter,6305,-15.889928628072958
+DQN (mixed),DQN,42,baseline,6045,-3.230438378825476
+DQN (mixed),DQN,42,noisy,6380,-3.9454545454545453
+DQN (mixed),DQN,42,stealthy,6270,-3.5467304625199363
+DQN (mixed),DQN,42,server_hunter,6305,-4.004440919904837
+DQN (mixed),DQN,123,baseline,6045,-3.4223325062034737
+DQN (mixed),DQN,123,noisy,6380,-3.4025078369905954
+DQN (mixed),DQN,123,stealthy,6270,-3.351196172248804
+DQN (mixed),DQN,123,server_hunter,6305,-3.557811260904044
+DQN (mixed),DQN,456,baseline,6045,-3.0137303556658397
+DQN (mixed),DQN,456,noisy,6380,-3.572100313479624
+DQN (mixed),DQN,456,stealthy,6270,-3.278787878787879
+DQN (mixed),DQN,456,server_hunter,6305,-3.5873116574147503
+PPO (mixed),PPO,42,baseline,6045,-3.168569065343259
+PPO (mixed),PPO,42,noisy,6380,-3.4326018808777428
+PPO (mixed),PPO,42,stealthy,6270,-3.234768740031898
+PPO (mixed),PPO,42,server_hunter,6305,-3.403330689928628
+PPO (mixed),PPO,123,baseline,6045,-3.2754342431761785
+PPO (mixed),PPO,123,noisy,6380,-3.3322884012539187
+PPO (mixed),PPO,123,stealthy,6270,-3.3859649122807016
+PPO (mixed),PPO,123,server_hunter,6305,-3.5559080095162567
+PPO (mixed),PPO,456,baseline,6045,-3.256575682382134
+PPO (mixed),PPO,456,noisy,6380,-3.441692789968652
+PPO (mixed),PPO,456,stealthy,6270,-3.2803827751196173
+PPO (mixed),PPO,456,server_hunter,6305,-3.4398096748612215

@@ -1,0 +1,601 @@
+agent,family,train_seed,step,reward_effect_switch1,new_compromises_effect_switch1
+Random,baseline,-,1,0.0,0.0
+Random,baseline,-,2,0.0,0.0
+Random,baseline,-,3,0.0,0.0
+Random,baseline,-,4,0.0,0.0
+Random,baseline,-,5,0.0,0.0
+Random,baseline,-,6,0.0,0.0
+Random,baseline,-,7,0.0,0.0
+Random,baseline,-,8,0.0,0.0
+Random,baseline,-,9,0.0,0.0
+Random,baseline,-,10,0.0,0.0
+Random,baseline,-,11,0.0,0.0
+Random,baseline,-,12,0.0,0.0
+Random,baseline,-,13,0.0,0.0
+Random,baseline,-,14,0.0,0.0
+Random,baseline,-,15,0.0,0.0
+Random,baseline,-,16,0.02,-0.002
+Random,baseline,-,17,0.0,0.002
+Random,baseline,-,18,-0.02,0.002
+Random,baseline,-,19,-0.04,0.002
+Random,baseline,-,20,-0.1,0.006
+Random,baseline,-,21,-0.14,0.004
+Random,baseline,-,22,-0.1,-0.004
+Random,baseline,-,23,-0.08,-0.002
+Random,baseline,-,24,-0.1,0.002
+Random,baseline,-,25,-0.1,0.0
+Random,baseline,-,26,-0.1,0.0
+Random,baseline,-,27,-0.1,0.0
+Random,baseline,-,28,-0.08,-0.002
+Random,baseline,-,29,-0.1,0.002
+Random,baseline,-,30,-0.1,0.0
+Random,baseline,-,31,-0.14,0.004
+Random,baseline,-,32,-0.12,-0.002
+Random,baseline,-,33,-0.12,0.0
+Random,baseline,-,34,-0.1,-0.002
+Random,baseline,-,35,-0.1,0.0
+Random,baseline,-,36,-0.08,-0.002
+Random,baseline,-,37,-0.1,0.002
+Random,baseline,-,38,-0.1,0.0
+Random,baseline,-,39,-0.1,0.0
+Random,baseline,-,40,-0.1,0.0
+Random,baseline,-,41,-0.06,-0.004
+Random,baseline,-,42,-0.06,0.0
+Random,baseline,-,43,-0.04,-0.002
+Random,baseline,-,44,-0.04,0.0
+Random,baseline,-,45,-0.02,-0.002
+Random,baseline,-,46,-0.02,0.0
+Random,baseline,-,47,-0.02,0.0
+Random,baseline,-,48,-0.02,0.0
+Random,baseline,-,49,-0.02,0.0
+Random,baseline,-,50,-0.02,0.0
+No-op,baseline,-,1,0.0,0.0
+No-op,baseline,-,2,0.0,0.0
+No-op,baseline,-,3,0.0,0.0
+No-op,baseline,-,4,0.0,0.0
+No-op,baseline,-,5,0.0,0.0
+No-op,baseline,-,6,0.0,0.0
+No-op,baseline,-,7,0.0,0.0
+No-op,baseline,-,8,0.0,0.0
+No-op,baseline,-,9,0.0,0.0
+No-op,baseline,-,10,0.0,0.0
+No-op,baseline,-,11,0.0,0.0
+No-op,baseline,-,12,0.0,0.0
+No-op,baseline,-,13,0.0,0.0
+No-op,baseline,-,14,0.0,0.0
+No-op,baseline,-,15,0.0,0.0
+No-op,baseline,-,16,-0.02,0.006
+No-op,baseline,-,17,-0.58,0.044
+No-op,baseline,-,18,-0.14,-0.016
+No-op,baseline,-,19,-0.2,0.014
+No-op,baseline,-,20,-0.18,0.002
+No-op,baseline,-,21,-0.38,0.012
+No-op,baseline,-,22,-0.68,0.018
+No-op,baseline,-,23,-0.8,0.016
+No-op,baseline,-,24,-1.16,0.004
+No-op,baseline,-,25,-1.08,0.004
+No-op,baseline,-,26,-1.0,0.0
+No-op,baseline,-,27,-1.2,-0.004
+No-op,baseline,-,28,-1.16,-0.008
+No-op,baseline,-,29,-1.1,-0.01
+No-op,baseline,-,30,-1.22,0.008
+No-op,baseline,-,31,-1.08,0.006
+No-op,baseline,-,32,-1.44,0.016
+No-op,baseline,-,33,-1.74,0.014
+No-op,baseline,-,34,-1.94,0.008
+No-op,baseline,-,35,-2.16,0.01
+No-op,baseline,-,36,-2.42,0.006
+No-op,baseline,-,37,-2.54,0.004
+No-op,baseline,-,38,-2.32,-0.018
+No-op,baseline,-,39,-2.16,-0.012
+No-op,baseline,-,40,-1.9,0.002
+No-op,baseline,-,41,-1.78,0.0
+No-op,baseline,-,42,-2.2,0.014
+No-op,baseline,-,43,-2.3,-0.006
+No-op,baseline,-,44,-1.94,-0.024
+No-op,baseline,-,45,-1.7,-0.004
+No-op,baseline,-,46,-1.92,0.006
+No-op,baseline,-,47,-1.54,-0.018
+No-op,baseline,-,48,-1.56,-0.002
+No-op,baseline,-,49,-1.38,-0.002
+No-op,baseline,-,50,-1.4,-0.006
+Patch-all,baseline,-,1,0.0,0.0
+Patch-all,baseline,-,2,0.0,0.0
+Patch-all,baseline,-,3,0.0,0.0
+Patch-all,baseline,-,4,0.0,0.0
+Patch-all,baseline,-,5,0.0,0.0
+Patch-all,baseline,-,6,0.0,0.0
+Patch-all,baseline,-,7,0.0,0.0
+Patch-all,baseline,-,8,0.0,0.0
+Patch-all,baseline,-,9,0.0,0.0
+Patch-all,baseline,-,10,0.0,0.0
+Patch-all,baseline,-,11,0.0,0.0
+Patch-all,baseline,-,12,0.0,0.0
+Patch-all,baseline,-,13,0.0,0.0
+Patch-all,baseline,-,14,0.0,0.0
+Patch-all,baseline,-,15,0.0,0.0
+Patch-all,baseline,-,16,-0.02,0.002
+Patch-all,baseline,-,17,-0.02,0.0
+Patch-all,baseline,-,18,0.0,-0.002
+Patch-all,baseline,-,19,0.16,-0.016
+Patch-all,baseline,-,20,0.18,-0.002
+Patch-all,baseline,-,21,0.04,0.014
+Patch-all,baseline,-,22,0.08,-0.004
+Patch-all,baseline,-,23,0.22,-0.014
+Patch-all,baseline,-,24,0.36,-0.006
+Patch-all,baseline,-,25,0.14,0.022
+Patch-all,baseline,-,26,0.1,0.004
+Patch-all,baseline,-,27,0.0,0.006
+Patch-all,baseline,-,28,0.0,-0.004
+Patch-all,baseline,-,29,-0.06,0.006
+Patch-all,baseline,-,30,0.08,-0.01
+Patch-all,baseline,-,31,0.0,0.012
+Patch-all,baseline,-,32,0.12,-0.004
+Patch-all,baseline,-,33,0.26,-0.014
+Patch-all,baseline,-,34,0.16,0.01
+Patch-all,baseline,-,35,0.0,0.008
+Patch-all,baseline,-,36,0.16,-0.02
+Patch-all,baseline,-,37,0.18,0.002
+Patch-all,baseline,-,38,0.42,-0.016
+Patch-all,baseline,-,39,0.4,-0.002
+Patch-all,baseline,-,40,0.26,0.014
+Patch-all,baseline,-,41,0.42,-0.016
+Patch-all,baseline,-,42,0.62,-0.004
+Patch-all,baseline,-,43,0.64,-0.002
+Patch-all,baseline,-,44,0.72,-0.012
+Patch-all,baseline,-,45,0.82,-0.006
+Patch-all,baseline,-,46,0.58,0.02
+Patch-all,baseline,-,47,0.54,0.008
+Patch-all,baseline,-,48,0.54,0.0
+Patch-all,baseline,-,49,0.52,-0.006
+Patch-all,baseline,-,50,0.42,0.002
+Patch-exposed,baseline,-,1,0.0,0.0
+Patch-exposed,baseline,-,2,0.0,0.0
+Patch-exposed,baseline,-,3,0.0,0.0
+Patch-exposed,baseline,-,4,0.0,0.0
+Patch-exposed,baseline,-,5,0.0,0.0
+Patch-exposed,baseline,-,6,0.0,0.0
+Patch-exposed,baseline,-,7,0.0,0.0
+Patch-exposed,baseline,-,8,0.0,0.0
+Patch-exposed,baseline,-,9,0.0,0.0
+Patch-exposed,baseline,-,10,0.0,0.0
+Patch-exposed,baseline,-,11,0.0,0.0
+Patch-exposed,baseline,-,12,0.0,0.0
+Patch-exposed,baseline,-,13,0.0,0.0
+Patch-exposed,baseline,-,14,0.0,0.0
+Patch-exposed,baseline,-,15,0.0,0.0
+Patch-exposed,baseline,-,16,0.24,-0.004
+Patch-exposed,baseline,-,17,-0.12,0.02
+Patch-exposed,baseline,-,18,-0.1,-0.002
+Patch-exposed,baseline,-,19,-0.02,-0.008
+Patch-exposed,baseline,-,20,-0.06,0.012
+Patch-exposed,baseline,-,21,-0.1,0.004
+Patch-exposed,baseline,-,22,0.2,-0.006
+Patch-exposed,baseline,-,23,0.26,0.002
+Patch-exposed,baseline,-,24,0.28,-0.002
+Patch-exposed,baseline,-,25,0.22,0.01
+Patch-exposed,baseline,-,26,0.28,0.006
+Patch-exposed,baseline,-,27,-0.22,0.026
+Patch-exposed,baseline,-,28,-0.54,0.0
+Patch-exposed,baseline,-,29,-0.48,-0.014
+Patch-exposed,baseline,-,30,-0.76,0.024
+Patch-exposed,baseline,-,31,-0.92,0.012
+Patch-exposed,baseline,-,32,-0.78,-0.006
+Patch-exposed,baseline,-,33,-1.12,0.018
+Patch-exposed,baseline,-,34,-1.32,0.016
+Patch-exposed,baseline,-,35,-1.38,0.01
+Patch-exposed,baseline,-,36,-1.8,0.018
+Patch-exposed,baseline,-,37,-1.88,0.0
+Patch-exposed,baseline,-,38,-1.9,0.002
+Patch-exposed,baseline,-,39,-1.92,-0.002
+Patch-exposed,baseline,-,40,-2.12,0.012
+Patch-exposed,baseline,-,41,-2.28,0.008
+Patch-exposed,baseline,-,42,-2.26,0.014
+Patch-exposed,baseline,-,43,-2.36,-0.002
+Patch-exposed,baseline,-,44,-2.32,0.0
+Patch-exposed,baseline,-,45,-2.24,0.004
+Patch-exposed,baseline,-,46,-2.38,-0.002
+Patch-exposed,baseline,-,47,-2.6,0.006
+Patch-exposed,baseline,-,48,-2.8,0.016
+Patch-exposed,baseline,-,49,-2.68,0.0
+Patch-exposed,baseline,-,50,-2.66,-0.006
+Reactive-patch,baseline,-,1,0.0,0.0
+Reactive-patch,baseline,-,2,0.0,0.0
+Reactive-patch,baseline,-,3,0.0,0.0
+Reactive-patch,baseline,-,4,0.0,0.0
+Reactive-patch,baseline,-,5,0.0,0.0
+Reactive-patch,baseline,-,6,0.0,0.0
+Reactive-patch,baseline,-,7,0.0,0.0
+Reactive-patch,baseline,-,8,0.0,0.0
+Reactive-patch,baseline,-,9,0.0,0.0
+Reactive-patch,baseline,-,10,0.0,0.0
+Reactive-patch,baseline,-,11,0.0,0.0
+Reactive-patch,baseline,-,12,0.0,0.0
+Reactive-patch,baseline,-,13,0.0,0.0
+Reactive-patch,baseline,-,14,0.0,0.0
+Reactive-patch,baseline,-,15,0.0,0.0
+Reactive-patch,baseline,-,16,0.0,0.0
+Reactive-patch,baseline,-,17,0.008,0.0
+Reactive-patch,baseline,-,18,-0.048,0.0
+Reactive-patch,baseline,-,19,-0.008,0.0
+Reactive-patch,baseline,-,20,-0.028,-0.002
+Reactive-patch,baseline,-,21,0.044,0.0
+Reactive-patch,baseline,-,22,0.004,0.0
+Reactive-patch,baseline,-,23,0.028,0.0
+Reactive-patch,baseline,-,24,0.028,0.0
+Reactive-patch,baseline,-,25,0.02,0.0
+Reactive-patch,baseline,-,26,0.068,0.0
+Reactive-patch,baseline,-,27,0.06,0.0
+Reactive-patch,baseline,-,28,0.052,0.0
+Reactive-patch,baseline,-,29,-0.02,0.0
+Reactive-patch,baseline,-,30,0.02,0.0
+Reactive-patch,baseline,-,31,0.012,0.0
+Reactive-patch,baseline,-,32,0.044,0.0
+Reactive-patch,baseline,-,33,0.044,0.0
+Reactive-patch,baseline,-,34,0.052,0.0
+Reactive-patch,baseline,-,35,-0.092,0.0
+Reactive-patch,baseline,-,36,0.06,0.0
+Reactive-patch,baseline,-,37,0.044,0.0
+Reactive-patch,baseline,-,38,0.076,0.0
+Reactive-patch,baseline,-,39,0.02,0.0
+Reactive-patch,baseline,-,40,0.052,0.0
+Reactive-patch,baseline,-,41,0.036,0.0
+Reactive-patch,baseline,-,42,0.02,0.0
+Reactive-patch,baseline,-,43,-0.048,0.002
+Reactive-patch,baseline,-,44,0.0,0.0
+Reactive-patch,baseline,-,45,-0.016,0.0
+Reactive-patch,baseline,-,46,0.016,0.0
+Reactive-patch,baseline,-,47,-0.008,0.0
+Reactive-patch,baseline,-,48,-0.104,0.0
+Reactive-patch,baseline,-,49,-0.052,-0.002
+Reactive-patch,baseline,-,50,0.068,0.0
+Alert-responder,baseline,-,1,0.0,0.0
+Alert-responder,baseline,-,2,0.0,0.0
+Alert-responder,baseline,-,3,0.0,0.0
+Alert-responder,baseline,-,4,0.0,0.0
+Alert-responder,baseline,-,5,0.0,0.0
+Alert-responder,baseline,-,6,0.0,0.0
+Alert-responder,baseline,-,7,0.0,0.0
+Alert-responder,baseline,-,8,0.0,0.0
+Alert-responder,baseline,-,9,0.0,0.0
+Alert-responder,baseline,-,10,0.0,0.0
+Alert-responder,baseline,-,11,0.0,0.0
+Alert-responder,baseline,-,12,0.0,0.0
+Alert-responder,baseline,-,13,0.0,0.0
+Alert-responder,baseline,-,14,0.0,0.0
+Alert-responder,baseline,-,15,0.0,0.0
+Alert-responder,baseline,-,16,-0.04,0.0
+Alert-responder,baseline,-,17,-0.024,0.004
+Alert-responder,baseline,-,18,-0.096,0.004
+Alert-responder,baseline,-,19,-0.152,0.004
+Alert-responder,baseline,-,20,-0.14,-0.006
+Alert-responder,baseline,-,21,-0.108,0.0
+Alert-responder,baseline,-,22,0.04,-0.006
+Alert-responder,baseline,-,23,-0.104,0.004
+Alert-responder,baseline,-,24,-0.024,-0.004
+Alert-responder,baseline,-,25,0.072,-0.008
+Alert-responder,baseline,-,26,-0.076,0.01
+Alert-responder,baseline,-,27,-0.004,-0.004
+Alert-responder,baseline,-,28,0.204,-0.012
+Alert-responder,baseline,-,29,0.192,0.002
+Alert-responder,baseline,-,30,0.132,-0.006
+Alert-responder,baseline,-,31,0.172,-0.004
+Alert-responder,baseline,-,32,0.08,0.002
+Alert-responder,baseline,-,33,-0.004,0.002
+Alert-responder,baseline,-,34,-0.032,0.014
+Alert-responder,baseline,-,35,-0.144,-0.008
+Alert-responder,baseline,-,36,-0.184,0.016
+Alert-responder,baseline,-,37,-0.364,0.006
+Alert-responder,baseline,-,38,-0.22,0.004
+Alert-responder,baseline,-,39,-0.28,-0.002
+Alert-responder,baseline,-,40,-0.268,0.002
+Alert-responder,baseline,-,41,-0.328,0.01
+Alert-responder,baseline,-,42,-0.392,0.0
+Alert-responder,baseline,-,43,-0.404,-0.002
+Alert-responder,baseline,-,44,-0.376,-0.002
+Alert-responder,baseline,-,45,-0.352,-0.008
+Alert-responder,baseline,-,46,-0.304,-0.004
+Alert-responder,baseline,-,47,-0.064,-0.008
+Alert-responder,baseline,-,48,-0.012,-0.002
+Alert-responder,baseline,-,49,-0.032,0.002
+Alert-responder,baseline,-,50,-0.108,-0.006
+DQN (mixed),DQN,42,1,0.0,0.0
+DQN (mixed),DQN,42,2,0.0,0.0
+DQN (mixed),DQN,42,3,0.0,0.0
+DQN (mixed),DQN,42,4,0.0,0.0
+DQN (mixed),DQN,42,5,0.0,0.0
+DQN (mixed),DQN,42,6,0.0,0.0
+DQN (mixed),DQN,42,7,0.0,0.0
+DQN (mixed),DQN,42,8,0.0,0.0
+DQN (mixed),DQN,42,9,0.0,0.0
+DQN (mixed),DQN,42,10,0.0,0.0
+DQN (mixed),DQN,42,11,0.0,0.0
+DQN (mixed),DQN,42,12,0.0,0.0
+DQN (mixed),DQN,42,13,0.0,0.0
+DQN (mixed),DQN,42,14,0.0,0.0
+DQN (mixed),DQN,42,15,0.0,0.0
+DQN (mixed),DQN,42,16,0.0,0.0
+DQN (mixed),DQN,42,17,0.0,0.0
+DQN (mixed),DQN,42,18,-0.008,0.0
+DQN (mixed),DQN,42,19,-0.012,0.0
+DQN (mixed),DQN,42,20,0.008,0.0
+DQN (mixed),DQN,42,21,0.012,0.0
+DQN (mixed),DQN,42,22,0.0,0.0
+DQN (mixed),DQN,42,23,-0.004,0.0
+DQN (mixed),DQN,42,24,-0.02,0.0
+DQN (mixed),DQN,42,25,0.004,0.0
+DQN (mixed),DQN,42,26,0.036,0.0
+DQN (mixed),DQN,42,27,0.024,0.0
+DQN (mixed),DQN,42,28,-0.016,0.0
+DQN (mixed),DQN,42,29,-0.016,0.0
+DQN (mixed),DQN,42,30,0.0,0.0
+DQN (mixed),DQN,42,31,0.0,0.0
+DQN (mixed),DQN,42,32,0.052,-0.002
+DQN (mixed),DQN,42,33,0.04,0.0
+DQN (mixed),DQN,42,34,-0.012,0.0
+DQN (mixed),DQN,42,35,-0.024,0.0
+DQN (mixed),DQN,42,36,0.008,0.0
+DQN (mixed),DQN,42,37,0.012,0.002
+DQN (mixed),DQN,42,38,-0.008,0.002
+DQN (mixed),DQN,42,39,-0.012,0.002
+DQN (mixed),DQN,42,40,-0.008,0.0
+DQN (mixed),DQN,42,41,-0.068,0.0
+DQN (mixed),DQN,42,42,-0.044,-0.002
+DQN (mixed),DQN,42,43,-0.048,0.0
+DQN (mixed),DQN,42,44,-0.048,0.002
+DQN (mixed),DQN,42,45,-0.084,0.002
+DQN (mixed),DQN,42,46,-0.052,0.0
+DQN (mixed),DQN,42,47,-0.088,0.0
+DQN (mixed),DQN,42,48,-0.092,0.0
+DQN (mixed),DQN,42,49,-0.06,-0.002
+DQN (mixed),DQN,42,50,0.02,-0.002
+DQN (mixed),DQN,123,1,0.0,0.0
+DQN (mixed),DQN,123,2,0.0,0.0
+DQN (mixed),DQN,123,3,0.0,0.0
+DQN (mixed),DQN,123,4,0.0,0.0
+DQN (mixed),DQN,123,5,0.0,0.0
+DQN (mixed),DQN,123,6,0.0,0.0
+DQN (mixed),DQN,123,7,0.0,0.0
+DQN (mixed),DQN,123,8,0.0,0.0
+DQN (mixed),DQN,123,9,0.0,0.0
+DQN (mixed),DQN,123,10,0.0,0.0
+DQN (mixed),DQN,123,11,0.0,0.0
+DQN (mixed),DQN,123,12,0.0,0.0
+DQN (mixed),DQN,123,13,0.0,0.0
+DQN (mixed),DQN,123,14,0.0,0.0
+DQN (mixed),DQN,123,15,0.0,0.0
+DQN (mixed),DQN,123,16,0.0,0.0
+DQN (mixed),DQN,123,17,0.0,0.0
+DQN (mixed),DQN,123,18,-0.02,0.0
+DQN (mixed),DQN,123,19,-0.012,0.0
+DQN (mixed),DQN,123,20,-0.004,-0.002
+DQN (mixed),DQN,123,21,0.036,0.0
+DQN (mixed),DQN,123,22,0.016,0.0
+DQN (mixed),DQN,123,23,0.016,0.0
+DQN (mixed),DQN,123,24,0.028,0.0
+DQN (mixed),DQN,123,25,0.016,0.0
+DQN (mixed),DQN,123,26,0.048,0.0
+DQN (mixed),DQN,123,27,0.052,0.0
+DQN (mixed),DQN,123,28,0.036,0.0
+DQN (mixed),DQN,123,29,-0.004,0.0
+DQN (mixed),DQN,123,30,0.024,0.0
+DQN (mixed),DQN,123,31,0.02,0.0
+DQN (mixed),DQN,123,32,0.028,0.0
+DQN (mixed),DQN,123,33,0.036,0.0
+DQN (mixed),DQN,123,34,0.028,0.0
+DQN (mixed),DQN,123,35,-0.04,0.0
+DQN (mixed),DQN,123,36,0.04,0.0
+DQN (mixed),DQN,123,37,0.024,0.0
+DQN (mixed),DQN,123,38,0.048,0.0
+DQN (mixed),DQN,123,39,0.024,0.0
+DQN (mixed),DQN,123,40,0.036,0.0
+DQN (mixed),DQN,123,41,0.02,0.0
+DQN (mixed),DQN,123,42,0.016,0.0
+DQN (mixed),DQN,123,43,-0.028,0.002
+DQN (mixed),DQN,123,44,-0.004,0.0
+DQN (mixed),DQN,123,45,-0.016,0.0
+DQN (mixed),DQN,123,46,0.012,0.0
+DQN (mixed),DQN,123,47,-0.028,0.0
+DQN (mixed),DQN,123,48,-0.044,0.0
+DQN (mixed),DQN,123,49,-0.008,-0.002
+DQN (mixed),DQN,123,50,0.036,0.0
+DQN (mixed),DQN,456,1,0.0,0.0
+DQN (mixed),DQN,456,2,0.0,0.0
+DQN (mixed),DQN,456,3,0.0,0.0
+DQN (mixed),DQN,456,4,0.0,0.0
+DQN (mixed),DQN,456,5,0.0,0.0
+DQN (mixed),DQN,456,6,0.0,0.0
+DQN (mixed),DQN,456,7,0.0,0.0
+DQN (mixed),DQN,456,8,0.0,0.0
+DQN (mixed),DQN,456,9,0.0,0.0
+DQN (mixed),DQN,456,10,0.0,0.0
+DQN (mixed),DQN,456,11,0.0,0.0
+DQN (mixed),DQN,456,12,0.0,0.0
+DQN (mixed),DQN,456,13,0.0,0.0
+DQN (mixed),DQN,456,14,0.0,0.0
+DQN (mixed),DQN,456,15,0.0,0.0
+DQN (mixed),DQN,456,16,0.0,0.0
+DQN (mixed),DQN,456,17,0.004,0.0
+DQN (mixed),DQN,456,18,-0.012,0.0
+DQN (mixed),DQN,456,19,-0.008,0.0
+DQN (mixed),DQN,456,20,0.0,0.0
+DQN (mixed),DQN,456,21,0.012,0.0
+DQN (mixed),DQN,456,22,-0.02,0.0
+DQN (mixed),DQN,456,23,-0.008,0.0
+DQN (mixed),DQN,456,24,-0.008,0.0
+DQN (mixed),DQN,456,25,-0.008,0.0
+DQN (mixed),DQN,456,26,0.024,0.0
+DQN (mixed),DQN,456,27,0.032,0.0
+DQN (mixed),DQN,456,28,-0.024,0.0
+DQN (mixed),DQN,456,29,-0.044,0.0
+DQN (mixed),DQN,456,30,-0.012,0.0
+DQN (mixed),DQN,456,31,0.0,0.0
+DQN (mixed),DQN,456,32,0.004,0.0
+DQN (mixed),DQN,456,33,-0.012,0.0
+DQN (mixed),DQN,456,34,0.012,0.0
+DQN (mixed),DQN,456,35,-0.064,0.0
+DQN (mixed),DQN,456,36,0.008,0.0
+DQN (mixed),DQN,456,37,0.016,0.0
+DQN (mixed),DQN,456,38,-0.004,0.002
+DQN (mixed),DQN,456,39,-0.012,0.0
+DQN (mixed),DQN,456,40,0.008,0.0
+DQN (mixed),DQN,456,41,-0.02,0.0
+DQN (mixed),DQN,456,42,-0.012,0.0
+DQN (mixed),DQN,456,43,-0.008,0.0
+DQN (mixed),DQN,456,44,0.004,0.0
+DQN (mixed),DQN,456,45,-0.024,0.0
+DQN (mixed),DQN,456,46,-0.02,0.0
+DQN (mixed),DQN,456,47,-0.024,0.0
+DQN (mixed),DQN,456,48,-0.08,0.002
+DQN (mixed),DQN,456,49,-0.052,0.0
+DQN (mixed),DQN,456,50,-0.004,0.0
+PPO (mixed),PPO,42,1,0.0,0.0
+PPO (mixed),PPO,42,2,0.0,0.0
+PPO (mixed),PPO,42,3,0.0,0.0
+PPO (mixed),PPO,42,4,0.0,0.0
+PPO (mixed),PPO,42,5,0.0,0.0
+PPO (mixed),PPO,42,6,0.0,0.0
+PPO (mixed),PPO,42,7,0.0,0.0
+PPO (mixed),PPO,42,8,0.0,0.0
+PPO (mixed),PPO,42,9,0.0,0.0
+PPO (mixed),PPO,42,10,0.0,0.0
+PPO (mixed),PPO,42,11,0.0,0.0
+PPO (mixed),PPO,42,12,0.0,0.0
+PPO (mixed),PPO,42,13,0.0,0.0
+PPO (mixed),PPO,42,14,0.0,0.0
+PPO (mixed),PPO,42,15,0.0,0.0
+PPO (mixed),PPO,42,16,0.0,0.0
+PPO (mixed),PPO,42,17,0.004,0.0
+PPO (mixed),PPO,42,18,-0.052,0.0
+PPO (mixed),PPO,42,19,-0.016,0.0
+PPO (mixed),PPO,42,20,-0.004,0.0
+PPO (mixed),PPO,42,21,0.02,0.0
+PPO (mixed),PPO,42,22,-0.028,0.0
+PPO (mixed),PPO,42,23,0.008,0.0
+PPO (mixed),PPO,42,24,0.048,-0.002
+PPO (mixed),PPO,42,25,0.016,0.0
+PPO (mixed),PPO,42,26,-0.012,0.002
+PPO (mixed),PPO,42,27,0.024,0.0
+PPO (mixed),PPO,42,28,-0.02,0.0
+PPO (mixed),PPO,42,29,-0.036,0.0
+PPO (mixed),PPO,42,30,0.008,0.0
+PPO (mixed),PPO,42,31,-0.032,0.0
+PPO (mixed),PPO,42,32,0.036,0.0
+PPO (mixed),PPO,42,33,-0.056,0.0
+PPO (mixed),PPO,42,34,0.008,0.002
+PPO (mixed),PPO,42,35,-0.064,0.0
+PPO (mixed),PPO,42,36,-0.044,0.002
+PPO (mixed),PPO,42,37,-0.072,0.0
+PPO (mixed),PPO,42,38,0.028,0.0
+PPO (mixed),PPO,42,39,0.0,0.0
+PPO (mixed),PPO,42,40,-0.008,0.0
+PPO (mixed),PPO,42,41,-0.044,0.0
+PPO (mixed),PPO,42,42,-0.06,-0.002
+PPO (mixed),PPO,42,43,-0.052,0.002
+PPO (mixed),PPO,42,44,-0.064,0.0
+PPO (mixed),PPO,42,45,-0.068,0.0
+PPO (mixed),PPO,42,46,-0.02,0.0
+PPO (mixed),PPO,42,47,-0.064,0.0
+PPO (mixed),PPO,42,48,-0.104,0.0
+PPO (mixed),PPO,42,49,-0.012,-0.002
+PPO (mixed),PPO,42,50,0.0,0.0
+PPO (mixed),PPO,123,1,0.0,0.0
+PPO (mixed),PPO,123,2,0.0,0.0
+PPO (mixed),PPO,123,3,0.0,0.0
+PPO (mixed),PPO,123,4,0.0,0.0
+PPO (mixed),PPO,123,5,0.0,0.0
+PPO (mixed),PPO,123,6,0.0,0.0
+PPO (mixed),PPO,123,7,0.0,0.0
+PPO (mixed),PPO,123,8,0.0,0.0
+PPO (mixed),PPO,123,9,0.0,0.0
+PPO (mixed),PPO,123,10,0.0,0.0
+PPO (mixed),PPO,123,11,0.0,0.0
+PPO (mixed),PPO,123,12,0.0,0.0
+PPO (mixed),PPO,123,13,0.0,0.0
+PPO (mixed),PPO,123,14,0.0,0.0
+PPO (mixed),PPO,123,15,0.0,0.0
+PPO (mixed),PPO,123,16,0.0,0.0
+PPO (mixed),PPO,123,17,-0.008,0.0
+PPO (mixed),PPO,123,18,0.0,0.0
+PPO (mixed),PPO,123,19,0.024,0.0
+PPO (mixed),PPO,123,20,0.0,0.0
+PPO (mixed),PPO,123,21,0.052,0.0
+PPO (mixed),PPO,123,22,-0.044,0.0
+PPO (mixed),PPO,123,23,0.012,0.0
+PPO (mixed),PPO,123,24,-0.024,0.0
+PPO (mixed),PPO,123,25,-0.024,0.0
+PPO (mixed),PPO,123,26,0.036,0.0
+PPO (mixed),PPO,123,27,0.048,0.0
+PPO (mixed),PPO,123,28,0.044,0.0
+PPO (mixed),PPO,123,29,0.004,0.0
+PPO (mixed),PPO,123,30,0.068,0.0
+PPO (mixed),PPO,123,31,0.012,0.0
+PPO (mixed),PPO,123,32,0.008,0.0
+PPO (mixed),PPO,123,33,0.008,0.002
+PPO (mixed),PPO,123,34,-0.028,0.0
+PPO (mixed),PPO,123,35,-0.088,0.0
+PPO (mixed),PPO,123,36,-0.032,0.0
+PPO (mixed),PPO,123,37,-0.068,0.0
+PPO (mixed),PPO,123,38,-0.02,0.0
+PPO (mixed),PPO,123,39,-0.056,0.0
+PPO (mixed),PPO,123,40,0.012,-0.002
+PPO (mixed),PPO,123,41,-0.044,0.0
+PPO (mixed),PPO,123,42,0.008,0.0
+PPO (mixed),PPO,123,43,0.016,0.002
+PPO (mixed),PPO,123,44,0.004,0.0
+PPO (mixed),PPO,123,45,-0.088,0.0
+PPO (mixed),PPO,123,46,-0.044,0.0
+PPO (mixed),PPO,123,47,-0.076,0.0
+PPO (mixed),PPO,123,48,-0.064,0.0
+PPO (mixed),PPO,123,49,-0.096,0.0
+PPO (mixed),PPO,123,50,-0.04,0.0
+PPO (mixed),PPO,456,1,0.0,0.0
+PPO (mixed),PPO,456,2,0.0,0.0
+PPO (mixed),PPO,456,3,0.0,0.0
+PPO (mixed),PPO,456,4,0.0,0.0
+PPO (mixed),PPO,456,5,0.0,0.0
+PPO (mixed),PPO,456,6,0.0,0.0
+PPO (mixed),PPO,456,7,0.0,0.0
+PPO (mixed),PPO,456,8,0.0,0.0
+PPO (mixed),PPO,456,9,0.0,0.0
+PPO (mixed),PPO,456,10,0.0,0.0
+PPO (mixed),PPO,456,11,0.0,0.0
+PPO (mixed),PPO,456,12,0.0,0.0
+PPO (mixed),PPO,456,13,0.0,0.0
+PPO (mixed),PPO,456,14,0.0,0.0
+PPO (mixed),PPO,456,15,0.0,0.0
+PPO (mixed),PPO,456,16,0.0,0.0
+PPO (mixed),PPO,456,17,0.0,0.0
+PPO (mixed),PPO,456,18,-0.012,0.0
+PPO (mixed),PPO,456,19,0.0,0.0
+PPO (mixed),PPO,456,20,0.004,-0.002
+PPO (mixed),PPO,456,21,0.064,0.0
+PPO (mixed),PPO,456,22,0.004,0.0
+PPO (mixed),PPO,456,23,0.016,0.0
+PPO (mixed),PPO,456,24,-0.04,0.0
+PPO (mixed),PPO,456,25,-0.024,0.0
+PPO (mixed),PPO,456,26,0.008,0.0
+PPO (mixed),PPO,456,27,0.112,0.0
+PPO (mixed),PPO,456,28,-0.016,0.0
+PPO (mixed),PPO,456,29,-0.016,0.0
+PPO (mixed),PPO,456,30,-0.004,0.0
+PPO (mixed),PPO,456,31,-0.008,0.0
+PPO (mixed),PPO,456,32,0.068,0.0
+PPO (mixed),PPO,456,33,0.04,0.0
+PPO (mixed),PPO,456,34,0.056,0.0
+PPO (mixed),PPO,456,35,-0.012,0.0
+PPO (mixed),PPO,456,36,0.028,0.0
+PPO (mixed),PPO,456,37,0.06,0.0
+PPO (mixed),PPO,456,38,0.008,0.0
+PPO (mixed),PPO,456,39,-0.004,0.0
+PPO (mixed),PPO,456,40,0.024,0.0
+PPO (mixed),PPO,456,41,0.016,0.0
+PPO (mixed),PPO,456,42,0.008,0.0
+PPO (mixed),PPO,456,43,-0.004,0.002
+PPO (mixed),PPO,456,44,0.004,0.0
+PPO (mixed),PPO,456,45,0.0,0.0
+PPO (mixed),PPO,456,46,-0.032,0.0
+PPO (mixed),PPO,456,47,0.004,0.0
+PPO (mixed),PPO,456,48,-0.028,0.0
+PPO (mixed),PPO,456,49,-0.044,0.0
+PPO (mixed),PPO,456,50,0.0,0.0
