@@ -1,0 +1,37 @@
+agent,family,train_seed,strategy,reward_per_step,steps
+Random,baseline,-,baseline,-26.449128367670365,6310
+Random,baseline,-,noisy,-26.11402985074627,6700
+Random,baseline,-,stealthy,-25.667207792207794,6160
+Random,baseline,-,server_hunter,-25.83533447684391,5830
+No-op,baseline,-,baseline,-31.771565495207668,6260
+No-op,baseline,-,noisy,-34.27342549923195,6510
+No-op,baseline,-,stealthy,-30.314569536423843,6040
+No-op,baseline,-,server_hunter,-35.76090468497577,6190
+Patch-all,baseline,-,baseline,-10.699435938759065,6205
+Patch-all,baseline,-,noisy,-12.004470938897168,6710
+Patch-all,baseline,-,stealthy,-10.09,6000
+Patch-all,baseline,-,server_hunter,-12.072308956450287,6085
+Patch-exposed,baseline,-,baseline,-16.011499611499612,6435
+Patch-exposed,baseline,-,noisy,-17.39015897047691,6605
+Patch-exposed,baseline,-,stealthy,-14.898732037193575,5915
+Patch-exposed,baseline,-,server_hunter,-18.45128205128205,6045
+Reactive-patch,baseline,-,baseline,-1.6579984239558707,6345
+Reactive-patch,baseline,-,noisy,-2.0231611893583725,6390
+Reactive-patch,baseline,-,stealthy,-1.7370517928286853,6275
+Reactive-patch,baseline,-,server_hunter,-1.5776293823038396,5990
+Alert-responder,baseline,-,baseline,-13.397510373443984,6025
+Alert-responder,baseline,-,noisy,-14.363392857142857,6720
+Alert-responder,baseline,-,stealthy,-13.115020746887966,6025
+Alert-responder,baseline,-,server_hunter,-15.186195826645266,6230
+DQN (mixed),DQN,123,baseline,-3.3698804780876492,6275
+DQN (mixed),DQN,123,noisy,-3.842433697347894,6410
+DQN (mixed),DQN,123,stealthy,-3.468382944489139,6215
+DQN (mixed),DQN,123,server_hunter,-3.4295081967213115,6100
+DQN (mixed),DQN,42,baseline,-3.333226581265012,6245
+DQN (mixed),DQN,42,noisy,-3.241423948220065,6180
+DQN (mixed),DQN,42,stealthy,-3.054283426741393,6245
+DQN (mixed),DQN,42,server_hunter,-3.2360189573459714,6330
+DQN (mixed),DQN,456,baseline,-3.144747725392887,6045
+DQN (mixed),DQN,456,noisy,-3.3943396226415095,6360
+DQN (mixed),DQN,456,stealthy,-3.043973941368078,6140
+DQN (mixed),DQN,456,server_hunter,-3.285205267234702,6455

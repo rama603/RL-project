@@ -1,0 +1,12 @@
+agent,train_seed,episodes,share_schedule_differs_from_reactive_patch_ORIGINAL_ENV,share_differs_MATCHED_ENV
+Random,-,500,0.964,0.0
+No-op,-,500,0.972,0.0
+Patch-all,-,500,0.952,0.0
+Patch-exposed,-,500,0.964,0.0
+Alert-responder,-,500,0.972,0.0
+DQN (mixed),42,500,0.622,0.0
+DQN (mixed),123,500,0.09,0.0
+DQN (mixed),456,500,0.372,0.0
+PPO (mixed),42,500,0.42,0.0
+PPO (mixed),123,500,0.19,0.0
+PPO (mixed),456,500,0.54,0.0

@@ -4,3 +4,8 @@ numpy==2.4.6
 pandas==2.2.3
 stable_baselines3==2.9.2
 torch==2.14.1
+# evaluation / plotting. The final evaluation is run in a clean environment installed from this file;
+# requirements-lock.txt lists every installed package of that environment, and each results manifest.json
+# records the versions actually used (plot_results.py flags any difference from these pins).
+scipy==1.18.1
+matplotlib==3.11.2

@@ -40,6 +40,58 @@ obs, reward, terminated, truncated, info = env.step(env.action_space.sample())
 
 Train a first DQN: `python train_agent.py easy` (saves `dqn_easy.zip`).
 
+## Evaluation (baselines, final agents, switching experiment)
+
+The final agent is the **mixed-difficulty DQN** in `Final_Mixed_Models/` (training seeds 42, 123, 456).
+The single-level models in `models/` and `InitialTraining/` were exploratory and are not part of the final comparison.
+
+```bash
+python -m venv .venv-eval        # a clean environment (keep it outside cloud-synced folders such as OneDrive)
+.venv-eval/Scripts/python -m pip install -r requirements.txt   # exact pins; requirements-lock.txt = full tested list
+python -m unittest test_env test_evaluation   # environment + evaluation tests
+python evaluate.py --require-ppo # 6 baselines + DQN + PPO, 4 levels, 500 episodes each (--no-ppo: without PPO)
+python switching_experiment.py --require-ppo   # switch vs matched no-switch control, single strategies, intervals
+python behavior_analysis.py      # action frequencies, unnecessary blocking, reward decomposition (+ separate diagnostic)
+python check_consistency.py      # all outputs: same models (MD5, steps), seeds, settings, package versions
+python plot_results.py           # runs the consistency check, then figures + results/final/RESULTS.md
+```
+
+| File | Purpose
+|---|---
+| `baselines.py` | Random, No-op, Patch-all, Patch-exposed, Reactive-patch, Alert-responder (same `reset(seed)` / `act(obs)` interface as the agents)
+| `matched_attacker.py` | Evaluation-only attacker with a pre-drawn strategy schedule, so every agent meets the same attacker (the environment files are unchanged)
+| `evaluate.py` | Final comparison: same seeds and attacker for every agent, raw reward, greedy actions; episode CIs, per-seed results, variability across training seeds, paired t / Wilcoxon tests with Holm correction; `manifest.json` with model hashes and package versions
+| `switching_experiment.py` | Effect of a strategy switch against a matched no-switch control (reward, new compromises, incremental damage, defensive actions), RNG diagnostic, single-strategy evaluation, switch-interval sensitivity
+| `behavior_analysis.py` | What the agents do; the diagnostic "no unnecessary blocks" intervention is reported separately and is not a trained-agent result
+| `check_consistency.py` | Refuses mixed outputs: every manifest and episode table must use the same models, seeds, conditions, packages and code version
+| `plot_results.py` | Nine figures and `results/final/RESULTS.md`
+| `test_evaluation.py` | Tests of baselines, matched attacker, statistics, switching windows, training-budget check, model discovery, PPO import, consistency check
+
+**Evaluation seeds.** Episode seeds **20000-20499** are the fixed final comparison set, used for every agent and
+experiment (other ranges: the notebook used 0-99, the teammates' evaluations 1000-1099, the first evaluation version 0-499).
+`results/v1_original/` keeps that first version unchanged for comparison, and `results/v2_dqn_only/` the
+DQN-and-baselines run on seeds 20000-20499 that preceded the PPO models (its known issues are listed in its `NOTE.md`).
+
+**Statistics in the report.** Section 1 gives the mean, the SD over episodes and the 95% CI over episodes, all
+from the same population (for DQN/PPO: the per-episode average of the 3 trained models). The pooled SD over all
+3 x 500 runs and the variability across training seeds (SD, range, t-interval with df = 2) are reported
+separately. Every Holm family is listed in the report: primary (each learned agent vs every baseline, plus DQN vs
+PPO), per-seed (each trained model vs every baseline), and in the switching experiment one family per metric
+(agents x windows). Switching windows are only used when complete (the 15-step window excludes the switch at step 46).
+
+**Why matched attacker schedules.** In the original environment one random stream drives both the attacker's
+strategy switches and the attack outcomes, and how many numbers are drawn depends on the defender's actions. With
+the same seed, two agents can therefore meet different attacker schedules on the `switching` level.
+`matched_attacker.py` draws the schedule from a separate stream. On easy/medium/hard it reproduces the original
+environment exactly (tested).
+
+**PPO.** Train with `python train_ppo.py --seed 42` (also 123 and 456) from the repository root. The evaluation
+requires exactly `ppo_mix_seed_42.zip`, `ppo_mix_seed_123.zip` and `ppo_mix_seed_456.zip` in
+`results/ppo_mix/models/` (the default output) or `Final_PPO_Models/`, or a folder given with `--ppo-dir`.
+Checkpoints, extra files or missing seeds are rejected. Then rerun the scripts above. PPO collects complete
+rollouts of `n_steps` (2048) steps, so a 1,000,000-step run stores 1,001,472 steps (489 rollouts); the evaluation
+accepts this as budget-matched, records the exact number in `manifest.json` and the report, and warns for anything else.
+
 ## Environment summary
 
 - **Observation:** 26 floats in [0,1]: per host `[alert_level, vulnerable, blocked, isolated, service_available]`

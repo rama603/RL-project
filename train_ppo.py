@@ -19,7 +19,9 @@ from stable_baselines3.common.callbacks import CheckpointCallback
 from stable_baselines3.common.env_checker import check_env
 from stable_baselines3.common.monitor import Monitor
 
-from mixed_env import MixedDifficultyEnv
+# mixed_env.py lives in mixed_trainingFiles/; import it from there so the script runs from the
+# repository root (python train_ppo.py ...) like every other script.
+from mixed_trainingFiles.mixed_env import MixedDifficultyEnv
 
 
 class ScaleReward(gym.RewardWrapper):
