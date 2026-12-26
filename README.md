@@ -200,3 +200,45 @@ Reading:
 ## Changelog
 
 - v1.0: environment frozen after Member 1 hand-off (19 unit tests pass).
+
+
+## Final Mixed DQN Training
+
+A general-purpose DQN was trained across four environment configurations: Easy, Medium, Hard, and Switching.
+
+**Training configuration:**
+
+| Parameter | Value |
+|---|---|
+| Algorithm | DQN (Stable-Baselines3) |
+| Training timesteps | 1,000,000 per model |
+| Learning rate | 0.0001 |
+| Gamma | 0.99 |
+| Exploration fraction | 0.3 |
+| Initial epsilon | 1.0 |
+| Final epsilon | 0.05 |
+| Replay buffer | 100,000 |
+| Batch size | 64 |
+| Learning starts | 5,000 |
+| Random seeds | 42, 123, 456 |
+| Device | CPU |
+
+Training rewards were scaled by 1/100. Evaluation uses the original environment rewards.
+
+**Reproduce training:**
+
+Run from the repository root:
+
+```bash
+python train_Fatima.py mixed --timesteps 1000000 --gamma 0.99 --learning-rate 0.0001 --exploration-fraction 0.3 --seed 42 --run-name final1m
+```
+
+Repeat with seeds 123 and 456.
+
+**Saved results:**
+
+- Three trained Mixed DQN models in `models/`.
+- Training configurations and Monitor logs in `training_runs/`.
+- Mixed environment implementation in `mixed_trainingFiles/`.
+
+The models were evaluated on Easy, Medium, Hard, and Switching environments and compared with specialized DQN models.
