@@ -8,7 +8,8 @@ from stable_baselines3.common.env_checker import check_env
 from stable_baselines3.common.monitor import Monitor
 
 from cyber_env import CyberSecurityEnv
-from levels import make_config, MixedDifficultyEnv
+from levels import make_config
+from mixed_trainingFiles.mixed_env import MixedDifficultyEnv
 
 
 
