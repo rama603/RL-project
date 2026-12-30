@@ -48,10 +48,10 @@ import pandas as pd
 
 from config import ATTACKER_PROFILES, SERVER_NAME, EnvConfig
 from cyber_env import CyberSecurityEnv
-from evaluate import (FINAL_EPISODES, FINAL_SEED_START, OUT_ROOT, evaluate_agents, holm,
-                      load_agents, paired_test, run_episode, summarize, write_manifest)
+from .evaluate import (FINAL_EPISODES, FINAL_SEED_START, OUT_ROOT, evaluate_agents, holm,
+                       load_agents, paired_test, run_episode, summarize, write_manifest)
 from levels import make_config
-from matched_attacker import make_matched_env, make_schedule, switch_steps, without_switch_at
+from .matched_attacker import make_matched_env, make_schedule, switch_steps, without_switch_at
 
 STRATEGIES = list(ATTACKER_PROFILES.keys())       # baseline, noisy, stealthy, server_hunter
 INTERVALS = [5, 10, 15, 25, 50]                   # 50 = no switch inside a 50-step episode

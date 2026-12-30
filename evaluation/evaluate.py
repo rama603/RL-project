@@ -46,10 +46,10 @@ from typing import Callable, Dict, List, Optional, Sequence
 import numpy as np
 import pandas as pd
 
-from baselines import Policy, make_baselines
+from .baselines import Policy, make_baselines
 from config import HOST_NAMES, N_ACTIONS, N_HOSTS, SERVER_NAME
 from levels import make_config
-from matched_attacker import ScheduledAttacker, make_matched_env, make_schedule, switch_steps
+from .matched_attacker import ScheduledAttacker, make_matched_env, make_schedule, switch_steps
 
 try:
     from scipy import stats as _scipy_stats
@@ -57,7 +57,7 @@ except ImportError:          # statistics fall back to a normal approximation (f
     _scipy_stats = None
 
 LEVELS = ["easy", "medium", "hard", "switching"]
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_ROOT = os.path.join(ROOT, "results", "final")
 
 FINAL_SEED_START = 20_000            # fixed final comparison set (see docstring)

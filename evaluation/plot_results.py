@@ -1,8 +1,8 @@
 """
 plot_results.py - figures and the results report from the final evaluation outputs.
-Run evaluate.py, switching_experiment.py and behavior_analysis.py first.
+Run evaluation.evaluate, evaluation.switching_experiment and evaluation.behavior_analysis with python -m first.
 
-    python plot_results.py                      # reads / writes results/final/
+    python -m evaluation.plot_results            # reads / writes results/final/
 
 Figures (results/final/figures/)
     fig1_levels.png               mean episode reward per level (episode 95% CI; dots = training seeds)
@@ -29,8 +29,8 @@ from matplotlib.ticker import MaxNLocator
 import numpy as np
 import pandas as pd
 
-from check_consistency import check_results
-from evaluate import LEVELS, OUT_ROOT, ROOT
+from .check_consistency import check_results
+from .evaluate import LEVELS, OUT_ROOT, ROOT
 
 # Colour follows the agent in every figure (fixed categorical order, validated palette).
 COLORS = {

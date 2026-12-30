@@ -1,5 +1,5 @@
 """
-behavior_analysis.py - what do the agents actually do? (run evaluate.py first)
+behavior_analysis.py - what do the agents actually do? (run python -m evaluation.evaluate first)
 
 1. Behaviour of every evaluated agent, from results/final/evaluation/episodes.csv (the same
    episodes as the main comparison; each DQN training seed reported separately):
@@ -27,10 +27,10 @@ import os
 import numpy as np
 import pandas as pd
 
-from baselines import Policy
+from .baselines import Policy
 from config import N_HOSTS
-from evaluate import (ACTION_NAMES, OUT_ROOT, evaluate_agents, load_agents, paired_test,
-                      write_manifest)
+from .evaluate import (ACTION_NAMES, OUT_ROOT, evaluate_agents, load_agents, paired_test,
+                       write_manifest)
 from levels import make_config
 
 EVAL_DIR = os.path.join(OUT_ROOT, "evaluation")
