@@ -3,7 +3,7 @@ test_evaluation.py - tests of the evaluation component (baselines, matched attac
 statistics, switching windows, training-budget check, model discovery, PPO import,
 consistency of experiment outputs). The environment itself is tested in test_env.py.
 
-    python -m unittest test_evaluation -v
+    python -m unittest evaluation.test_evaluation -v
 """
 import os
 import tempfile
@@ -12,8 +12,8 @@ from collections import Counter
 
 import numpy as np
 
-from baselines import (AlertResponderPolicy, PatchAllPolicy, PatchExposedPolicy, ReactivePatchPolicy,
-                       RandomPolicy, make_baselines, patch)
+from .baselines import (AlertResponderPolicy, PatchAllPolicy, PatchExposedPolicy, ReactivePatchPolicy,
+                        RandomPolicy, make_baselines, patch)
 from config import EnvConfig
 from cyber_env import CyberSecurityEnv
 import json
@@ -21,13 +21,13 @@ import shutil
 
 import pandas as pd
 
-from check_consistency import check_results
-from evaluate import (DQN_PATTERN, PPO_PATTERN, Agent, ModelDiscoveryError, discover_models, holm,
-                      exact_differences, load_agents, paired_test, paired_tests, run_episode, summarize,
-                      training_budget_status, wilcoxon_p, write_manifest)
+from .check_consistency import check_results
+from .evaluate import (DQN_PATTERN, PPO_PATTERN, Agent, ModelDiscoveryError, discover_models, holm,
+                       exact_differences, load_agents, paired_test, paired_tests, run_episode, summarize,
+                       training_budget_status, wilcoxon_p, write_manifest)
 from levels import make_config
-from matched_attacker import make_matched_env, make_schedule, switch_steps, without_switch_at
-from switching_experiment import WINDOWS, part_a_b, summarize_effects, window_slice
+from .matched_attacker import make_matched_env, make_schedule, switch_steps, without_switch_at
+from .switching_experiment import WINDOWS, part_a_b, summarize_effects, window_slice
 
 
 def trace(env, policy, seed, schedule=None):
@@ -161,7 +161,7 @@ class TestStatistics(unittest.TestCase):
         self.assertAlmostEqual(paired_test(a, b)["p_ttest"], stats.ttest_rel(a, b).pvalue, places=12)
 
     def test_normal_fallback(self):
-        import evaluate
+        from . import evaluate
         saved = evaluate._scipy_stats
         try:
             evaluate._scipy_stats = None
@@ -216,7 +216,7 @@ class TestModelDiscovery(unittest.TestCase):
         return d
 
     def test_dqn_final_models_found(self):
-        from evaluate import DQN_DIR
+        from .evaluate import DQN_DIR
         found = discover_models(DQN_DIR, DQN_PATTERN)
         self.assertEqual(sorted(found), [42, 123, 456])
 
@@ -318,7 +318,7 @@ class TestBudgetAndStatsColumns(unittest.TestCase):
         per_ep = df[df.agent == "DQN"].groupby("episode_seed").reward.mean()
         self.assertAlmostEqual(p.sd_runs, df[df.agent == "DQN"].reward.std(ddof=1))
         self.assertAlmostEqual(p.sd_episodes, per_ep.std(ddof=1))
-        from evaluate import ci95_half
+        from .evaluate import ci95_half
         self.assertAlmostEqual(p.episode_ci95, ci95_half(per_ep))          # CI from the same population as sd_episodes
 
     def test_holm_family_columns(self):

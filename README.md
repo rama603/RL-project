@@ -13,6 +13,7 @@ company network (PC1-PC4 + a critical Server) against an attacker whose strategy
 | `cyber_env.py` | Gymnasium environment `CyberSecurityEnv` (`reset`, `step`) 
 | `levels.py` | Named difficulty levels: easy, medium, hard, switching 
 | `test_env.py` | 19 unit tests of the environment 
+| [`evaluation/`](evaluation/) | Baselines, experiments, statistical analysis, reporting and evaluation tests
 | `docs/MDP_formulation.md` | States, observations, actions, dynamics, reward (for the report) 
 | `train_agent.py` | First DQN training script (starting point) 
 | `notebooks/` | Prototype benchmark / alert-ablation / switching cells (starting points) 
@@ -45,27 +46,47 @@ Train a first DQN: `python train_agent.py easy` (saves `dqn_easy.zip`).
 The final agent is the **mixed-difficulty DQN** in `Final_Mixed_Models/` (training seeds 42, 123, 456).
 The single-level models in `models/` and `InitialTraining/` were exploratory and are not part of the final comparison.
 
-```bash
-python -m venv .venv-eval        # a clean environment (keep it outside cloud-synced folders such as OneDrive)
-.venv-eval/Scripts/python -m pip install -r requirements.txt   # exact pins; requirements-lock.txt = full tested list
-python -m unittest test_env test_evaluation   # environment + evaluation tests
-python evaluate.py --require-ppo # 6 baselines + DQN + PPO, 4 levels, 500 episodes each (--no-ppo: without PPO)
-python switching_experiment.py --require-ppo   # switch vs matched no-switch control, single strategies, intervals
-python behavior_analysis.py      # action frequencies, unnecessary blocking, reward decomposition (+ separate diagnostic)
-python check_consistency.py      # all outputs: same models (MD5, steps), seeds, settings, package versions
-python plot_results.py           # runs the consistency check, then figures + results/final/RESULTS.md
+Run the modules from the repository root with the evaluation virtual environment active.
+For a fresh setup in Windows PowerShell, keep the environment outside the repository.
+
+```powershell
+python -m venv "$HOME/.venvs/rl-project-eval"
+& "$HOME/.venvs/rl-project-eval/Scripts/Activate.ps1"
+python -m pip install -r requirements.txt
 ```
+
+`requirements-lock.txt` lists the full tested environment. These checks leave the saved results unchanged.
+
+```bash
+python -m unittest discover -v                         # all environment and evaluation tests
+python -m unittest evaluation.test_evaluation -v       # evaluation tests only
+python -m evaluation.check_consistency                 # check the saved results in results/final/
+python -m evaluation.evaluate --help                   # inspect options without starting a run
+```
+
+**Reproducing the benchmark** writes to `results/final/` by default. Run the following commands in order
+only when you intend to replace the corresponding outputs. The final command regenerates the figures and report.
+
+```bash
+python -m evaluation.evaluate --require-ppo              # six baselines, DQN and PPO across four levels
+python -m evaluation.switching_experiment --require-ppo  # controls, single strategies and intervals
+python -m evaluation.behavior_analysis                   # action frequencies, reward components and diagnostic
+python -m evaluation.check_consistency                   # check the new outputs together
+python -m evaluation.plot_results                        # recheck, then write figures and results/final/RESULTS.md
+```
+
+For a DQN-only comparison, replace `--require-ppo` with `--no-ppo` in both experiment commands.
 
 | File | Purpose
 |---|---
-| `baselines.py` | Random, No-op, Patch-all, Patch-exposed, Reactive-patch, Alert-responder (same `reset(seed)` / `act(obs)` interface as the agents)
-| `matched_attacker.py` | Evaluation-only attacker with a pre-drawn strategy schedule, so every agent meets the same attacker (the environment files are unchanged)
-| `evaluate.py` | Final comparison: same seeds and attacker for every agent, raw reward, greedy actions; episode CIs, per-seed results, variability across training seeds, paired t / Wilcoxon tests with Holm correction; `manifest.json` with model hashes and package versions
-| `switching_experiment.py` | Effect of a strategy switch against a matched no-switch control (reward, new compromises, incremental damage, defensive actions), RNG diagnostic, single-strategy evaluation, switch-interval sensitivity
-| `behavior_analysis.py` | What the agents do; the diagnostic "no unnecessary blocks" intervention is reported separately and is not a trained-agent result
-| `check_consistency.py` | Refuses mixed outputs: every manifest and episode table must use the same models, seeds, conditions, packages and code version
-| `plot_results.py` | Nine figures and `results/final/RESULTS.md`
-| `test_evaluation.py` | Tests of baselines, matched attacker, statistics, switching windows, training-budget check, model discovery, PPO import, consistency check
+| `evaluation/baselines.py` | Random, No-op, Patch-all, Patch-exposed, Reactive-patch, Alert-responder (same `reset(seed)` / `act(obs)` interface as the agents)
+| `evaluation/matched_attacker.py` | Evaluation-only attacker with a pre-drawn strategy schedule, so every agent meets the same attacker (the environment files are unchanged)
+| `evaluation/evaluate.py` | Final comparison: same seeds and attacker for every agent, raw reward, greedy actions; episode CIs, per-seed results, variability across training seeds, paired t / Wilcoxon tests with Holm correction; `manifest.json` with model hashes and package versions
+| `evaluation/switching_experiment.py` | Effect of a strategy switch against a matched no-switch control (reward, new compromises, incremental damage, defensive actions), RNG diagnostic, single-strategy evaluation, switch-interval sensitivity
+| `evaluation/behavior_analysis.py` | What the agents do; the diagnostic "no unnecessary blocks" intervention is reported separately and is not a trained-agent result
+| `evaluation/check_consistency.py` | Refuses mixed outputs: every manifest and episode table must use the same models, seeds, conditions, packages and code version
+| `evaluation/plot_results.py` | Nine figures and `results/final/RESULTS.md`
+| `evaluation/test_evaluation.py` | Tests of baselines, matched attacker, statistics, switching windows, training-budget check, model discovery, PPO import, consistency check
 
 **Evaluation seeds.** Episode seeds **20000-20499** are the fixed final comparison set, used for every agent and
 experiment (other ranges: the notebook used 0-99, the teammates' evaluations 1000-1099, the first evaluation version 0-499).
@@ -82,7 +103,7 @@ PPO), per-seed (each trained model vs every baseline), and in the switching expe
 **Why matched attacker schedules.** In the original environment one random stream drives both the attacker's
 strategy switches and the attack outcomes, and how many numbers are drawn depends on the defender's actions. With
 the same seed, two agents can therefore meet different attacker schedules on the `switching` level.
-`matched_attacker.py` draws the schedule from a separate stream. On easy/medium/hard it reproduces the original
+`evaluation/matched_attacker.py` draws the schedule from a separate stream. On easy/medium/hard it reproduces the original
 environment exactly (tested).
 
 **PPO.** Train with `python train_ppo.py --seed 42` (also 123 and 456) from the repository root. The evaluation
@@ -123,8 +144,8 @@ gamma / exploration, train longer (try 1M steps), try warm-starting `medium`/`ha
 compare one alternative algorithm (e.g. PPO), use at least 3 training seeds, save models and training curves.
 
 **Member 3 (baselines and evaluation).** Move the reference policies from the benchmark notebook into
-`baselines.py` (random, no-op, patch-all, patch-exposed, reactive-patch, and an alert-responder).
-Write `evaluate.py` that runs every policy on identical seeds for all levels, over multiple seeds / 500+
+`evaluation/baselines.py` (random, no-op, patch-all, patch-exposed, reactive-patch, and an alert-responder).
+Write `evaluation/evaluate.py` that runs every policy on identical seeds for all levels, over multiple seeds / 500+
 episodes, with mean, std and a significance estimate. **You own the "changing attack strategies" experiment**
 (level `switching`, and agents tested on strategies they were not trained on).
 

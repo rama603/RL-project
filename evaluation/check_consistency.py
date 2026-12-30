@@ -3,8 +3,8 @@ check_consistency.py - verify that all experiment outputs belong to ONE consiste
 same models (file, MD5, training steps), same episode seeds, same evaluation conditions,
 same package versions, same code version and requirements file.
 
-    python check_consistency.py                  # checks results/final/
-    python check_consistency.py --results-dir results/v2_dqn_only
+    python -m evaluation.check_consistency                  # checks results/final/
+    python -m evaluation.check_consistency --results-dir results/v2_dqn_only
 
 plot_results.py runs this check first and refuses to build figures / the report if it fails.
 """
@@ -15,7 +15,7 @@ from typing import List, Tuple
 
 import pandas as pd
 
-from evaluate import OUT_ROOT
+from .evaluate import OUT_ROOT
 
 EXPERIMENTS = {
     "evaluation": ["episodes.csv"],
